@@ -6,7 +6,7 @@
 }
 
 .primary-button{
-    background-color: blue;
+    background-color: #0000ff;
     color: white;
     font-size: 20px;
     padding: 15px;
@@ -15,9 +15,18 @@
 }
 
 .secondary-button{
-    background-color: yellow;
-    color: green;
+    background-color: #ffff00;
+    color: #00ff00;
     font-size: 15px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+.link-button{
+    background-color: #510000;
+    color: #ffffff;
+    font-size: 20px;
     padding: 15px;
     border: none;
     border-radius: 10px;
